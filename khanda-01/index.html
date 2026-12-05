@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khaṇḍa 1 — Praṇava, Nārāyaṇa and the Heart-Lotus — Ātmabodha Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Ātmabodha Upaniṣad Study</span><span class="bl-mr lang-mr">आत्मबोध उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ वाङ्मे मनसि प्रतिष्ठिता ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Ātmabodha</span><span class="bl-mr lang-mr">आत्मबोध</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Khaṇḍa 1 — Praṇava, Nārāyaṇa and the Heart-Lotus</span><span class="bl-mr lang-mr">खंड 1 — प्रणव, नारायण आणि हृदयकमळ</span></span>
+</div>
+<h1><span class="bl-en lang-en">Khaṇḍa 1 — Praṇava, Nārāyaṇa and the Heart-Lotus</span><span class="bl-mr lang-mr">खंड 1 — प्रणव, नारायण आणि हृदयकमळ</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">प्रथमः खण्डः — प्रणवनारायणौ हृत्पुण्डरीकं च</div>
+<p class="meta"><span class="bl-en lang-en">Eight sense units of prose with verse passages (15 sentences, 90 words): the Praṇava and Nārāyaṇa, the heart-lotus shining like lightning, prajñāna as Brahman, and the quoted prayer for the unceasing light. · 8 units</span><span class="bl-mr lang-mr">गद्य आणि पद्यांशांची आठ अर्थ-एकके (15 वाक्ये, 90 शब्द): प्रणव आणि नारायण, विजेप्रमाणे प्रकाशणारे हृदयकमळ, प्रज्ञान हेच ब्रह्म, आणि अखंड प्रकाशासाठीची उद्धृत प्रार्थना. · 8 एकके</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>There is no dialogue frame and no named teacher or questioner: the khaṇḍa is third-person exposition and praise, until its closing prayer turns to the first person. It opens by identifying the inward bliss, the Brahmapuruṣa, with the Praṇava — A, U and M, the three letters that are Om — whose utterance releases the yogin from the bondage of rebirth, and with Nārāyaṇa, bearer of conch, discus and mace, whose mantra-worshipper reaches Vaikuṇṭha (unit 1). The city of Brahman, the heart-lotus, is then mere effulgence like lightning, shining like a lamp (unit 2) — the place of this build’s one mūla correction, taḍidābha, ‘like lightning’. A verse names the same reality Brahmaṇya: son of Devakī, Madhusūdana, lotus-eyed Puṇḍarīkākṣa, Viṣṇu, Acyuta (unit 3); and prose restates him as the sole Nārāyaṇa abiding in all beings, the causal Puruṣa who is himself causeless, the supreme Brahman, Om (unit 4). Meditating on Viṣṇu, free from grief and delusion, one does not sink; duality becomes non-duality and fearlessness, while whoever sees manifoldness here passes from death to death (unit 5). In the centre of the heart-lotus all that is stands established in prajñāna; the world has prajñā as its eye, prajñā is the foundation, prajñāna is Brahman (unit 6) — and through that prajña-Ātman one ascends, attains all desires in the yonder world, and ‘became immortal, became immortal’ (unit 7). The khaṇḍa closes with a quoted prayer, irregular in form as received: ‘Where the light is unceasing … in that world, where self-assertion is dead, imperishable, unfailing, imperishable, place me; and one attains immortality also. Om, prostration’ (unit 8).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>संवाद-चौकट नाही आणि नावाने आलेला गुरू वा प्रश्नकर्ता नाही: खंड म्हणजे तृतीय-पुरुषी विवेचन व स्तुती आहे, त्याची शेवटची प्रार्थना प्रथम-पुरुषाकडे वळेपर्यंत. तो आंतरिक आनंदाला, ब्रह्मपुरुषाला, प्रणवाशी एकरूप करून सुरू होतो — अ, उ व म, ओं असलेली तीन अक्षरे — ज्याचा उच्चार योगीला पुनर्जन्माच्या बंधनातून सोडवतो, आणि शंख, चक्र व गदा धारण करणाऱ्या नारायणाशी, ज्याचा मंत्रोपासक वैकुंठाला पोहोचतो (एकक 1). ब्रह्माचे नगर, हृत्पुंडरीक, मग केवळ विजेसारखी प्रभा आहे, दिव्यासारखे चमकणारे (एकक 2) — या बांधणीच्या एकमेव मूलपाठ-दुरुस्तीचे, तडिदाभ ‘विजेसारखे’, स्थान. एक श्लोक त्याच वास्तवाला ब्रह्मण्य म्हणतो: देवकीपुत्र, मधुसूदन, पुंडरीकाक्ष, विष्णू, अच्युत (एकक 3); आणि गद्य त्याला सर्व भूतांत राहणारा एकमेव नारायण, स्वतः कारणरहित असलेला कारणपुरुष, परब्रह्म, ओं, असे पुन्हा मांडते (एकक 4). विष्णूचे ध्यान करत, शोक व मोह यांपासून मुक्त, मनुष्य बुडत नाही; द्वैत अद्वैत व अभय होते, तर जो येथे नानात्व पाहतो तो मृत्यूपासून मृत्यूकडे जातो (एकक 5). हृत्पुंडरीकाच्या मध्यात जे काही आहे ते प्रज्ञानात प्रतिष्ठित आहे; लोकाचा डोळा प्रज्ञा आहे, प्रज्ञा प्रतिष्ठा आहे, प्रज्ञान ब्रह्म आहे (एकक 6) — आणि त्या प्रज्ञ-आत्म्याद्वारे मनुष्य वर जातो, त्या लोकात सर्व काम मिळवतो, आणि ‘अमृत झाला, अमृत झाला’ (एकक 7). खंड एका उद्धृत प्रार्थनेने संपतो, मिळालेल्या रूपात अनियमित: ‘जिथे ज्योती अखंड आहे … त्या लोकात, जिथे स्वमान मेले आहे, अक्षत, अच्युत, अक्षत, मला ठेव; आणि मनुष्य अमृतत्वही गाठतो. ओं, नमः’ (एकक 8).</p></div>
+<ul class="themes lang-en"><li>Praṇava: A, U and M are Om; uttering him releases the yogin from rebirth (unit 1)</li><li>Nārāyaṇa of conch, discus and mace; the mantra-worshipper reaches Vaikuṇṭha (unit 1)</li><li>The heart-lotus, city of Brahman, mere effulgence like lightning — taḍidābha (unit 2)</li><li>Brahmaṇya: Devakī’s son, Madhusūdana, Puṇḍarīkākṣa, Viṣṇu, Acyuta (unit 3)</li><li>Duality become non-duality and fearlessness; seeing manifoldness, death to death (unit 5)</li><li>Prajñāna is Brahman; through the prajña-Ātman, immortality; the prayer for unceasing light (units 6–8)</li></ul><ul class="themes lang-mr"><li>प्रणव: अ, उ व म म्हणजे ओं; त्याचा उच्चार योगीला पुनर्जन्मातून सोडवतो (एकक 1)</li><li>शंख, चक्र व गदेचा नारायण; मंत्रोपासक वैकुंठाला पोहोचतो (एकक 1)</li><li>हृत्पुंडरीक, ब्रह्माचे नगर, केवळ विजेसारखी प्रभा — तडिदाभ (एकक 2)</li><li>ब्रह्मण्य: देवकीपुत्र, मधुसूदन, पुंडरीकाक्ष, विष्णू, अच्युत (एकक 3)</li><li>द्वैत अद्वैत व अभय झाले; नानात्व पाहिले तर मृत्यूपासून मृत्यू (एकक 5)</li><li>प्रज्ञान म्हणजे ब्रह्म; प्रज्ञ-आत्म्याद्वारे अमृतत्व; अखंड ज्योतीची प्रार्थना (एकक 6–8)</li></ul>
+<form class="goto" data-pat="unit-{k}.html" data-max="8"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">khaṇḍa</span><span class="bl-mr lang-mr">खण्ड</span> <input name="k" type="number" min="1" max="8" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="bl-en lang-en">Units</span><span class="bl-mr lang-mr">विभाग</span></h2>
+
+<a class="verse-link" href="unit-1.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 1, Unit 1</span><span class="bl-mr lang-mr">खण्ड 1, Unit 1</span></span>
+  <span><span class="deva verse-first">ओं प्रत्यगानन्दं ब्रह्मपुरुषं प्रणवस्वरूपं अकार उकारो मकार इति त्र्यक्षरं प्रणवं तदेतदोमिति । यमुक्त्वा मुच्यते योगी जन्मसंसारबन्धनात् । ओं नमो नारायणाय शङ्खचक्रगदाधराय तस्मात् ओं नमो नारायणायेति मन्त्रोपासको वैकुण्ठभवनं गमिष्यति ।</span><br><span class="meta">3 sentences</span></span>
+</a>
+<a class="verse-link" href="unit-2.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 1, Unit 2</span><span class="bl-mr lang-mr">खण्ड 1, Unit 2</span></span>
+  <span><span class="deva verse-first">अथ यदिदं ब्रह्मपुरं पुण्डरीकं तस्मात्तडिदाभमात्रं दीपवत्प्रकाशम् ॥</span><br><span class="meta">1 sentence</span></span>
+</a>
+<a class="verse-link" href="unit-3.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 1, Unit 3</span><span class="bl-mr lang-mr">खण्ड 1, Unit 3</span></span>
+  <span><span class="deva verse-first">ब्रह्मण्यो देवकीपुत्रो ब्रह्मण्यो मधुसूदनः । ब्रह्मण्यः पुण्डरीकाक्षो ब्रह्मण्यो विष्णुरच्युतः ॥</span><br><span class="meta">2 sentences</span></span>
+</a>
+<a class="verse-link" href="unit-4.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 1, Unit 4</span><span class="bl-mr lang-mr">खण्ड 1, Unit 4</span></span>
+  <span><span class="deva verse-first">सर्वभूतस्थमेकं नारायणं कारणपुरुषमकारणं परं ब्रह्मोम् ।</span><br><span class="meta">1 sentence</span></span>
+</a>
+<a class="verse-link" href="unit-5.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 1, Unit 5</span><span class="bl-mr lang-mr">खण्ड 1, Unit 5</span></span>
+  <span><span class="deva verse-first">शोकमोहविनिर्मुक्तो विष्णुं ध्यायन्न सीदति । द्वैताद्वैतमभयं भवति । मृत्योः स मृत्युमाप्नोति य इह नानेव पश्यति ।</span><br><span class="meta">3 sentences</span></span>
+</a>
+<a class="verse-link" href="unit-6.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 1, Unit 6</span><span class="bl-mr lang-mr">खण्ड 1, Unit 6</span></span>
+  <span><span class="deva verse-first">हृत्पद्ममध्ये सर्वं यत्तत्प्रज्ञाने प्रतिष्ठितम् । प्रज्ञानेत्रो लोकः प्रज्ञा प्रतिष्ठा प्रज्ञानं ब्रह्म ।</span><br><span class="meta">2 sentences</span></span>
+</a>
+<a class="verse-link" href="unit-7.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 1, Unit 7</span><span class="bl-mr lang-mr">खण्ड 1, Unit 7</span></span>
+  <span><span class="deva verse-first">स एतेन प्रज्ञेनात्मनास्माल्लोकादुत्क्रम्यामुष्मिन्स्वर्गे लोके सर्वान्कामानाप्त्वाऽमृतः समभवदमृतः समभवत् ।</span><br><span class="meta">1 sentence</span></span>
+</a>
+<a class="verse-link" href="unit-8.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 1, Unit 8</span><span class="bl-mr lang-mr">खण्ड 1, Unit 8</span></span>
+  <span><span class="deva verse-first">यत्र ज्योतिरजस्रं यस्मिंल्लोकेऽभ्यर्हितम् । तस्मिन्मां देहि स्वमानमृते लोके अक्षते अच्युते लोके अक्षते अमृतत्वं च गच्छत्यों नमः ॥</span><br><span class="meta">2 sentences</span></span>
+</a>
+<div class="pagenav"><a href="../index.html"><div class="lbl"><span class="bl-en lang-en">← Back</span><span class="bl-mr lang-mr">← मागे</span></div><div><span class="bl-en lang-en">Ātmabodha library</span><span class="bl-mr lang-mr">आत्मबोध उपनिषद ग्रंथालय</span></div></a><a class="next" href="../khanda-02/index.html"><div class="lbl"><span class="bl-en lang-en">Next khaṇḍa →</span><span class="bl-mr lang-mr">पुढील खण्ड →</span></div><div><span class="bl-en lang-en">Khaṇḍa 2 — ‘I Am’: The Ātman’s Declarations, Manana and the Fruit</span><span class="bl-mr lang-mr">खंड 2 — ‘मी आहे’: आत्म्याच्या घोषणा, मनन आणि फळ</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ वाङ्मे मनसि प्रतिष्ठिता ॥</div>
+<div class="footer"><span class="bl-en lang-en">Ātmabodha Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">आत्मबोध उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'atmabodha-upanishad-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>
